@@ -440,6 +440,7 @@ import { watch, nextTick, ref } from 'vue';
         width: 100%;
         height: 100%;
         position: relative;
+        cursor: crosshair;
 
         .target-1 {
           width: 28px;
